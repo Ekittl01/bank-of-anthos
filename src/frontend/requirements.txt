@@ -10,13 +10,13 @@ cachetools==5.5.0
     # via google-auth
 certifi==2024.8.30
     # via requests
-cffi==1.17.1
+cffi==2.0.0
     # via cryptography
 charset-normalizer==3.3.2
     # via requests
 click==8.1.7
     # via flask
-cryptography==44.0.1
+cryptography==46.0.5
     # via -r requirements.in
 deprecated==1.2.14
     # via
@@ -53,7 +53,7 @@ importlib-metadata==8.4.0
     #   opentelemetry-instrumentation-flask
 itsdangerous==2.2.0
     # via flask
-jinja2==3.1.4
+jinja2==3.1.6
     # via flask
 markupsafe==2.1.5
     # via
@@ -115,14 +115,14 @@ proto-plus==1.24.0
     # via
     #   google-api-core
     #   google-cloud-trace
-protobuf==5.28.2
+protobuf==5.29.6
     # via
     #   google-api-core
     #   google-cloud-trace
     #   googleapis-common-protos
     #   grpcio-status
     #   proto-plus
-pyasn1==0.6.1
+pyasn1==0.6.2
     # via
     #   pyasn1-modules
     #   rsa
@@ -132,7 +132,7 @@ pycparser==2.22
     # via cffi
 pyjwt==2.9.0
     # via -r requirements.in
-requests==2.32.3
+requests==2.32.4
     # via
     #   -r requirements.in
     #   google-api-core
@@ -143,11 +143,11 @@ typing-extensions==4.12.2
     # via
     #   opentelemetry-resourcedetector-gcp
     #   opentelemetry-sdk
-urllib3==2.2.3
+urllib3==2.6.3
     # via
     #   -r requirements.in
     #   requests
-werkzeug==3.0.4
+werkzeug==3.1.6
     # via flask
 wrapt==1.16.0
     # via
