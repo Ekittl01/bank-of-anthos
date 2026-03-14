@@ -159,7 +159,7 @@ proto-plus==1.24.0
     # via
     #   google-api-core
     #   google-cloud-trace
-protobuf==4.25.5
+protobuf==5.29.6
     # via
     #   -r requirements.in
     #   google-api-core
@@ -171,7 +171,7 @@ psycopg2-binary==2.9.9
     # via -r requirements.in
 py==1.11.0
     # via -r requirements.in
-pyasn1==0.6.1
+pyasn1==0.6.2
     # via
     #   -r requirements.in
     #   pyasn1-modules
@@ -198,7 +198,7 @@ pytest-cov==4.1.0
     # via -r requirements.in
 pytz==2023.4
     # via -r requirements.in
-requests==2.32.3
+requests==2.32.4
     # via
     #   -r requirements.in
     #   google-api-core
@@ -217,7 +217,7 @@ typing-extensions==4.12.2
     # via
     #   opentelemetry-resourcedetector-gcp
     #   opentelemetry-sdk
-urllib3==2.2.3
+urllib3==2.6.3
     # via
     #   -r requirements.in
     #   requests
@@ -227,7 +227,7 @@ webencodings==0.5.1
     # via
     #   -r requirements.in
     #   bleach
-werkzeug==3.0.6
+werkzeug==3.1.6
     # via flask
 wrapt==1.16.0
     # via
